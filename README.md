@@ -166,14 +166,42 @@ cd client
 npm run build
 ```
 
-## AI Tool Usage
+## AI Tool Usage – CodeZero Experience
 
-CodeZero was used to:
-- Explore the project structure and understand the application architecture.
-- Review the implementation and identify potential improvements.
-- Examine backend validation, error handling, and configuration.
+I used CodeZero AI IDE by Frigga Labs with Codex CLI as the selected coding agent during the development of this project.
 
-Codex CLI was made available as the coding agent in the CodeZero environment. Some file-writing operations through that environment failed, so the application code and fixes were implemented manually and verified by running the application and tests.
+CodeZero helped me understand the project structure, plan implementation tasks, and review the code. I independently implemented and tested the changes.
+
+### Specific Development Tasks
+
+**1. Project Structure and Architecture Analysis**
+- Used CodeZero to inspect the React frontend and Express backend structure.
+- It helped me understand the relationship between frontend services, backend routes, controllers, models, and MongoDB.
+- I independently verified the project files and understood the request flow.
+
+**2. Backend CRUD Implementation Planning**
+- Asked CodeZero to review the backend and suggest an implementation plan for CRUD operations.
+- It helped identify the required model, controller, and route structure.
+- CodeZero's file-writing operation encountered an environment error, so I implemented the files manually.
+- I independently tested Create, Read, Update, and Delete operations using PowerShell requests.
+
+**3. Code Review and Backend Improvements**
+- Used CodeZero for a read-only review of the backend implementation.
+- It identified improvement areas involving request validation, error handling, update-field restrictions, and environment configuration.
+- I manually implemented these improvements and verified them using valid and invalid API requests.
+
+**4. Testing Strategy and Validation**
+- Used CodeZero's review to identify gaps in automated backend testing.
+- Added tests using Node.js's built-in test runner and Mongoose model validation.
+- Independently ran `npm test` and confirmed that all three tests passed.
+
+### What I Learned
+
+CodeZero helped me understand the application architecture, identify implementation improvements, and plan testing activities. I also learned to verify AI-generated suggestions independently rather than accepting them without testing.
+
+Not all file-writing operations through CodeZero succeeded, so I manually implemented the required code and verified the final application.
+
+
 
 ## Limitations
 
