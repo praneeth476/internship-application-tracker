@@ -40,6 +40,7 @@ A full-stack MERN application that helps students manage and track their interns
 Internship Application Tracker/
 │
 ├── client/
+│   ├── screenshots/
 │   ├── src/
 │   │   ├── services/
 │   │   ├── App.jsx
@@ -76,7 +77,7 @@ Internship Application Tracker/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/praneeth476/internship-application-tracker
 cd internship-application-tracker
 ```
 
@@ -180,15 +181,26 @@ Codex CLI was made available as the coding agent in the CodeZero environment. So
 - The current application is intended as a demonstration project.
 - The backend API should be secured before public production deployment.
 
+## GitHub Repository
+
+[View Source Code on GitHub](https://github.com/praneeth476/internship-application-tracker)
+
 ## Screenshots and Demo
 
-Add screenshots of:
-- Dashboard
-- Add application form
-- Application list
-- Search and filtering
+### Dashboard
+![Internship Tracker Dashboard](client/screenshots/dashboard.png)
 
-Add a live demo link here when deployed.
+### Add Application Form
+![Add Application Form](client/screenshots/add-application.png)
+
+### Application List
+![Application List](client/screenshots/application-list.png)
+
+### Search and Filtering
+![Search and Filtering](client/screenshots/search-filter.png)
+
+### Live Demo
+Not deployed yet. A live demo link will be added after deployment.
 
 ## Author
 
